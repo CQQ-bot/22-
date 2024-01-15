@@ -1,0 +1,117 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.out-box {
+    height: 100%;
+    width: 100%;
+    text-align: center;
+    background-image: url("../imgs-background/view.png");
+    background-size: cover;
+    position: absolute;
+}
+.form {
+    width: 500px;
+    height: 400px;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    box-shadow:5px 5px 5px  5px black ;
+}
+.regist h1{
+    margin-top: 20px;
+}
+.account-regist{
+    display: flex;
+    font-size: 20px;
+    font-weight: normal;
+    margin-top: 20px;
+    margin-left: 80px;
+}
+.wrong{
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    margin-left: 376px;
+    display: none;
+}
+.right{
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    margin-left: 376px;
+    display: none;
+}
+.account-regist-textarea{
+    width: 260px;
+    height: 30px;
+    margin-left: 40px;
+    border-radius: 5px;
+    border: none;
+}
+.name-regist{
+    display: flex;
+    font-size: 20px;
+    font-weight: normal;
+    margin-left: 80px;
+    margin-top: 30px;
+}
+.name-regist-textarea{
+    width: 260px;
+    height: 30px;
+    margin-left: 60px;
+    border-radius: 5px;
+    border: none;
+}
+.email-regist{
+    display: flex;
+    font-size: 20px;
+    font-weight: normal;
+    margin-left: 80px;
+    margin-top: 30px;
+}
+.email-regist-textarea{
+    width: 260px;
+    height: 30px;
+    margin-left: 60px;
+    border-radius: 5px;
+    border: none;
+}
+.password-regist{
+    display: flex;
+    font-size: 20px;
+    font-weight: normal;
+    margin-left: 80px;
+    margin-top: 30px;
+}
+.password-regist-textarea{
+    width: 260px;
+    height: 30px;
+    margin-left: 60px;
+    border-radius: 5px;
+    border: none;
+}
+.button-regist{
+    font-size: 20px;
+    font-weight: lighter;
+    width: 100px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    background-color: pink;
+    margin-top: 30px;
+}
+.footer{
+    margin-top: 10px;
+    float: right;
+
+}
+.footer a{
+    text-decoration: none;
+    color: blue;
+}

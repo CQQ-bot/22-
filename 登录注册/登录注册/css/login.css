@@ -1,0 +1,116 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100%;
+}
+
+.out-box {
+    height: 100%;
+    width: 100%;
+    text-align: center;
+    background-image: url("../imgs-background/view.png");
+    background-size: cover;
+    position: absolute;
+}
+
+.form {
+    width: 500px;
+    height: 400px;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    box-shadow: 5px 5px 5px 5px black;
+}
+
+.form h1 {
+    margin-top: 50px;
+    font-size: 40px;
+}
+
+.account {
+    display: flex;
+    font-size: 25px;
+    font-weight: lighter;
+    margin-left: 120px;
+    margin-top: 30px;
+    width: 290px;
+}
+
+.login {
+    height: 350px;
+}
+
+.login-password {
+    display: flex;
+    font-size: 25px;
+    font-weight: lighter;
+    margin-left: 120px;
+    margin-top: 40px;
+    width: 290px;
+}
+
+.login-textarea {
+    width: 200px;
+    margin-left: 30px;
+}
+
+.login-buttom {
+    width: 500px;
+    height: 20px;
+    display: flex;
+}
+
+.sign {
+    margin-left: 100px;
+    margin-top: 30px;
+    font-size: large;
+    text-decoration: none;
+    color: blue;
+}
+
+.forget {
+    margin-left: 160px;
+    margin-top: 30px;
+    font-size: large;
+    text-decoration: none;
+    color: blue;
+}
+
+.button-login {
+
+}
+
+.button {
+    font-size: 25px;
+    font-weight: lighter;
+    width: 100px;
+    margin-top: 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: lightblue;
+    color: white;
+    cursor: pointer;
+}
+
+.wrong {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    margin-left: 300px;
+    display: none;
+}
+
+.right {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    margin-left: 300px;
+    display: none;
+}

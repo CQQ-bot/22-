@@ -1,0 +1,72 @@
+ <tr>
+      <th rowspan="4">类木行星</th>
+    </tr>
+  <tr>
+    <th rowspan="2">气巨星</th>
+    <td>木星</td>
+    <td><img src="../picture/木星.png" alt="木星"></td>
+    <td>1898</td>
+    <td>142984</td>
+    <td>1326</td>
+    <td>23.1</td>
+    <td>9.9</td>
+    <td>778.6</td>
+    <td>-110</td>
+    <td>67</td>
+    <td>     </td>
+  </tr>
+  <tr>
+    <td>土星</td>
+    <td><img src="../picture/土星.png" alt="土星"></td>
+    <td>568</td>
+    <td>120536</td>
+    <td>687</td>
+    <td>9.0</td>
+    <td>10.7</td>
+    <td>1433.5</td>
+    <td>-140</td>
+    <td>62</td>
+    <td>太阳系最大</td>
+  </tr>
+
+  <tr>
+    <th rowspan="2">冰巨星</th>
+    <td>天王星</td>
+    <td><img src="../picture/天王星.png" alt="天王星"></td>
+    <td>86.8</td>
+    <td>51118</td>
+    <td>1271</td>
+    <td>8.7</td>
+    <td>17.2</td>
+    <td>2872.5</td>
+    <td>-195</td>
+    <td>27</td>
+    <td>   </td>
+  </tr>
+  <tr>
+    <td>海王星</td>
+    <td><img src="../picture/海王星.png" alt="海王星"></td>
+    <td>102</td>
+    <td>49528</td>
+    <td>1638</td>
+    <td>11.0</td>
+    <td>16.1</td>
+    <td>4495.1</td>
+    <td>-200</td>
+    <td>14</td>
+    <td>   </td>
+  </tr>
+  <tr>
+    <td>矮行星</td>
+    <td>冥王星</td>
+    <td><img src="../picture/冥王星.png" alt="冥王星"></td>
+    <td>0.0146</td>
+    <td>2370</td>
+    <td>2095</td>
+    <td>0.7</td>
+    <td>153.3</td>
+    <td>5906.4</td>
+    <td>225</td>
+    <td>5</td>
+    <td>2006年降格，但<a href=" ">尚存争议</a> </td>
+  </tr>
